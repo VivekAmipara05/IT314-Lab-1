@@ -15,7 +15,7 @@ bool isValid(string s) {
                 return false;
 
             char top = st.top();
-
+// ok 
             if ((c == ')' && top != '(') ||
                 (c == '}' && top != '{') ||
                 (c == ']' && top != '[')) {
