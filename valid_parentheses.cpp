@@ -10,12 +10,13 @@ bool isValid(string s) {
         if (c == '(' || c == '{' || c == '[') {
             st.push(c);
         }
+
         else {
             if (st.empty())
                 return false;
 
             char top = st.top();
-// ok 
+
             if ((c == ')' && top != '(') ||
                 (c == '}' && top != '{') ||
                 (c == ']' && top != '[')) {
@@ -25,8 +26,7 @@ bool isValid(string s) {
             st.pop();
         }
     }
-
-    return true;
+    return st.empty();
 }
 
 int main() {
